@@ -30,9 +30,9 @@ for i in range(0, 10):
     articleLink[i] = linkGrab.entries[i].link
 
 
-choice = g.choicebox(logo, f"{pageTitle}: Recent 10", articleTitle)
+choice = g.choicebox(logo, f"{pageTitle}: Recent articles", articleTitle)
 link = ""
-for i in range(0, 10):
+for i in range(0, 50):
     if articleTitle[i] == choice:
         link = articleLink[i]
 
